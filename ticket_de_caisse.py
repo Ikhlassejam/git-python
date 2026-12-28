@@ -1,0 +1,7 @@
+Article = input("donne moi l article : ")
+Prix = float(input("entrer le prix d article :"))
+Quantité = int(input("entrer la quantité : "))
+Remise = int(input("entrer la remise :"))
+print(f"Total : {Prix *Quantité} DH" )
+print(f"Remise: {(Prix *Quantité)*10/100} DH")
+print(f"A payer :{Prix *Quantité - (Prix *Quantité)*10/100 } DH ")

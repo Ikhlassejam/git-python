@@ -27,5 +27,6 @@ def mention_note(Note):
         return("Non admis")
     else:
         return("Note invalid")
-print(mention_note(19))
+Note=float(input("Saisir une note svp : "))    
+print(mention_note(Note))
     
